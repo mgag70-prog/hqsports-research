@@ -54,3 +54,19 @@ cbb-revenue-share-2026/paste-into-substack.html
 cbb-revenue-share-2026/figures/cover-options/contact-sheet.png
 # start-here: paste page stays local
 start-here/paste-into-substack.html
+# LIV piece: fetched pages stay local
+liv-liquidation-2026/raw/
+# LIV piece: contact sheet is large; paste page and figures/raw/ are covered by the one-level rules above
+liv-liquidation-2026/figures/cover-options/contact-sheet.png
+# Sunday Recap image: generated backgrounds and the contact sheet stay local
+notes/the-ledger/sunday-recap/raw/
+notes/the-ledger/sunday-recap/contact-sheet.png
+lockout-countdown-2026/*/raw/
+# Cubs commitments piece: paste page and fetched pages stay local
+cubs-commitments-2026/paste-into-substack.html
+cubs-commitments-2026/raw/
+cubs-commitments-2026/figures/cover-options/contact-sheet.png
+# Licensed to Ill piece: fetched pages and the contact sheet stay local; the paste page is also covered by the one-level rule above
+licensed-to-ill-40-2026/paste-into-substack.html
+licensed-to-ill-40-2026/raw/
+licensed-to-ill-40-2026/figures/cover-options/contact-sheet.png

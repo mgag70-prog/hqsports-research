@@ -1,0 +1,17 @@
+{
+  "builder": "cover-options",
+  "note": "Full-bleed cover composed by figures/cover-options/build_options.py (command: cover), not by tools/compose_cover.py, whose panel layout would not reproduce it. Background is option A as generated, unedited (fal-ai/nano-banana-pro, fresh generation). Numerals are Charter Bold lining figures. Its record is in cover-prompt.md. Rebuild: python3 cubs-commitments-2026/figures/cover-options/build_options.py cover",
+  "subject": "A red brick outfield wall thick with dark green ivy at night under one hard stadium light, a single sheet of cream ruled ledger paper pinned to the brick with a brass pin in the upper right of the frame, on the paper only a column of short brick red ink bars that step down shorter and shorter toward the bottom of the page and no writing at all, a white baseball caught in the ivy beside the page.",
+  "seed": 9501,
+  "request": "01a21de5-b284-76a1-92e3-9c075d682804",
+  "headline": [
+    "$240 million.",
+    "Payroll down."
+  ],
+  "square_crop_x": 0.4,
+  "formats": {
+    "wide": {
+      "headline_max_width": 0.5
+    }
+  }
+}

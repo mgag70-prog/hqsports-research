@@ -1,0 +1,15 @@
+{
+  "builder": "cover-options",
+  "note": "Full-bleed cover composed by figures/cover-options/build_options.py (command: cover), not by tools/compose_cover.py, whose panel layout would not reproduce it. Background is option E: an edit of option A's background (fal-ai/nano-banana-pro/edit) that moves the chained gate to midday and adds a golf bag; the subject below is the edit instruction, and the record is in cover-prompt.md. Mirrored, with the type band darkened locally on top of the scrim. The cover line has no digits, so all of it is Georgia Bold. Rebuild: python3 liv-liquidation-2026/figures/cover-options/build_options.py cover",
+  "subject": "Keep the same composition, camera position and framing: the chained and padlocked black wrought iron gates and the stone pillars of a country club entrance. Change the time to bright midday daylight, with a clear blue sky, a green fairway and the clubhouse plainly visible through the bars. Add a leather golf bag full of clubs standing upright on the drive in front of the locked gate, a little to the left of the padlock, with a couple of plain white golf balls on the ground at its base. The golf bag and the clubs carry no markings or printing.",
+  "seed": 9312,
+  "request": "01a1f948-7f03-77b3-9ec7-e8b35e54d15f",
+  "edit_of": "option A, seed 9301, request 01a1f92c-1d77-7af0-be1c-759d1d666461",
+  "headline": [
+    "The door",
+    "is closed."
+  ],
+  "square_crop_x": 0.38,
+  "flip": true,
+  "band_boost": true
+}

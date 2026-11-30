@@ -1,0 +1,36 @@
+key,value,unit,source,url,note
+cubs_2026_tax,269.22,USD millions,"Spotrac 2026 luxury-tax payroll, read Oct 19 2026 (mlb-floor-2026/data/2026-vs-cap-floor.csv)",https://www.spotrac.com/mlb/tax/_/year/2026,7th in MLB; includes player benefits
+cubs_2026_tax_rank,7,rank,same,https://www.spotrac.com/mlb/tax/_/year/2026,
+cbt_2026,244,USD millions,"MLB Trade Rumors (Anthony Franco), Nov 23 2026",https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,"2026 base tax threshold ($194M 'would've been $50MM below'); MLBTR: 'The Cubs exceeded the luxury tax threshold in 2026'"
+cubs_2026_payroll_open,222,USD millions,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,"'opened the 26 campaign close to $222MM' (payroll, not tax)"
+cubs_2026_payroll_end,249,USD millions,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,"'finished the year north of $249MM' (payroll, not tax)"
+spotrac_2027_tax,209.35,USD millions,"Spotrac 2027 projected tax payroll, read Oct 27 2026 (mlb-2027-cap-2026/data/2027-vs-cap.csv)",https://www.spotrac.com/mlb/tax/_/year/2027,"12th in MLB; guaranteed 148.97 + arb 30.45 + pre-arb 7.0 + fixed 22.92; before option, tender and free-agent decisions"
+spotrac_2027_rank,12,rank,same,https://www.spotrac.com/mlb/tax/_/year/2027,
+mlbtr_2027_payroll_pre,144,USD millions,"MLB Trade Rumors, Nov 23 2026",https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,"'projected 2027 payroll around $144MM (including arbitration estimates)' before Rogers"
+mlbtr_2027_payroll_rogers,168,USD millions,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,'around $168MM' with Rogers
+mlbtr_2027_tax_rogers,194,USD millions,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,"'luxury tax number climbs to roughly $194MM' with Rogers, before Sato"
+mlbtr_capacity_low,50,USD millions,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,"'another $50-60MM in short-term spending capacity even if ownership doesn't raise payroll' (MLBTR's view; written before Sato)"
+mlbtr_capacity_high,60,USD millions,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,
+rogers_years,5,years,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,"Nov 23; pending physical; 'an escalator package and some deferrals that'll bring down the net present value'; salary breakdown not reported"
+rogers_total,120,USD millions,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,
+sato_years,6,years,"MLB Trade Rumors, Nov 24 2026 (Jeff Passan, ESPN, first reported terms)",https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html,"age 27; 2026 NPB Triple Crown .306/.383/.609, 39 HR; expected corner OF"
+sato_total,120,USD millions,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html,
+sato_posting_fee,20,USD millions,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html,"'around $20MM' to Hanshin, MLBTR estimate; not in the tax payroll"
+spree_hours,12,hours,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html,'$240MM in the span of 12 hours'
+cap_2028,258.2,USD millions,"ESPN, Nov 3 2026 (lockout-countdown week-01 context)",https://www.espn.com/mlb/story/_/id/50370860/mlb-proposes-delaying-salary-cap-2028-season,"owners' proposed 2028 cap; 50-50 split of projected 2028 revenue"
+rogers_qo_cost,"second- and fifth-highest 2027 draft picks, $1M of 2028 international bonus pool",,"MLB Trade Rumors, Nov 23 2026",https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,"Rogers rejected Baltimore's QO; Cubs pay top penalty because they exceeded the tax in 2026"
+suzuki_qo,rejected,,"Chicago Sun-Times (Vinnie Duber), Nov 24 2026",https://chicago.suntimes.com/cubs/2026/11/24/cubs-teruaki-sato-mlb-offseason-free-agents-rumors-outfield-third-base-jed-hoyer-contract-salary,"rejected the Cubs' $23.15M QO; Cubs get a pick after round 4 if he signs elsewhere (MLBTR)"
+qo_value,23.15,USD millions,Just Baseball (week-01 context),https://www.justbaseball.com/mlb/offseason-schedule-key-dates-lockout/,
+rotation_fa,"Kevin Gausman, Clay Holmes, Matthew Boyd, Shota Imanaga, David Peterson",,"MLB Trade Rumors, Nov 23 2026",https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,"'They could lose an entire rotation'; Cade Horton and Ben Brown out to open the season; current group Steele, Assad, Cabrera, Garrett"
+rotation_fa_count,5,pitchers,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html,
+gausman_tigers,"1 year, $25M",,"Yahoo Sports free-agency live blog",https://sports.yahoo.com/mlb/live/mlb-free-agency-news-live-updates-best-available-171409867.html,"Gausman signed with Detroit after the Rogers deal; confirm date before using"
+lineup_fa,"Seiya Suzuki, Ian Happ",,"MLB Trade Rumors, Nov 24 2026",https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html,"internal options Ramirez, Shaw, Alcantara for the other corner OF spot; DH leaders Suzuki, Conforto, Ballesteros all gone"
+cubs_runs_2026,led MLB in scoring,,same,https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html,'comfortably paced the league in scoring'
+cubs_2026_finish,Wild Card,,mlb-floor-2026/data/postseason-2026.csv,,lost Wild Card round to SD
+lockout_expected,"December 2",,Just Baseball (week-01 context),https://www.justbaseball.com/mlb/offseason-schedule-key-dates-lockout/,expected start if no deal; CBA expires Dec 1
+lockout_effects,transaction freeze,,"TSN/ESPN, Nov 3 2026 (week-01 context)",https://www.tsn.ca/mlb/article/will-there-be-a-lockout-a-salary-cap-mlbs-labor-battle-explained-n1-50370123/,no signings or trades of 40-man players during a lockout
+wrigley_piece,,,Ledger & Whistle,https://ledgerandwhistle.substack.com/p/i-paid-for-the-same-four-wrigley,prior Cubs piece (season-ticket invoices)
+week4_piece,,,Ledger & Whistle,https://ledgerandwhistle.substack.com/p/6-days-left-and-free-agents-have,lockout countdown week 4 (Cubs $240M in the free-agent tally)
+cap_piece,,,Ledger & Whistle,https://ledgerandwhistle.substack.com/p/the-dodgers-are-already-133-million,October 2027-projection piece (Spotrac Oct 27 numbers)
+week1_piece,,,Ledger & Whistle,https://ledgerandwhistle.substack.com/p/26-days-left-the-owners-moved-their,lockout countdown week 1 (the $258.2M line; what a lockout freezes); URL from week-04 data/context.csv
+suzuki_qo_piece,"Cubs outfielder Seiya Suzuki rejects qualifying offer, turning down one-year deal worth $23.15 million",,"Chicago Sun-Times, linked from the Nov 24 2026 Duber story",https://chicago.suntimes.com/cubs/2026/11/17/cubs-seiya-suzuki-qualifying-offer-free-agent-mlb-offseason-rumors-right-field,title read in raw/suntimes-sato.html on Nov 27 2026; not opened itself

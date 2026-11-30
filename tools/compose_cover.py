@@ -24,6 +24,7 @@ Each piece supplies figures/cover.json:
    "headline": ["line one", "line two"],
    "sub": ["optional line"],
    "eyebrow": "OPTIONAL SMALL LINE ABOVE THE HEADLINE",
+   "wordmark": "OPTIONAL: REPLACES 'LEDGER & WHISTLE' TOP LEFT, SAME SIZE AND POSITION",
    "square_crop_x": 0.42,
    "formats": {"wide": {"headline_max_width": 0.31},
                "square": {"anchor": ["bottom", 0.94], "headline": ["other", "line breaks"]}}}
@@ -306,6 +307,17 @@ def normalize(text: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[*_`]", "", text)).lower()
 
 
+def wordmark_text(cfg: dict) -> str:
+    """The wordmark for this piece: cover.json's optional "wordmark", else the house one."""
+    return (cfg.get("wordmark") or "").strip() or WORDMARK
+
+
+def wordmark_span(text: str, size: tuple[int, int]) -> float:
+    """Width of a wordmark as a fraction of the frame width, at the house size and tracking."""
+    px = max(1, round(size[1] * WORDMARK_SIZE))
+    return text_extent(FONT_SUPPORT, px, round(px * WORDMARK_TRACKING, 2), text)[0] / size[0]
+
+
 def piece_format(name: str, cfg: dict) -> tuple[dict, dict]:
     """A format's settings and its overlay text, with this piece's overrides applied."""
     override = cfg.get("formats", {}).get(name, {})
@@ -323,6 +335,7 @@ def piece_format(name: str, cfg: dict) -> tuple[dict, dict]:
         zones.append(((x0, y0, x1, y1), ZONE_TARGETS[target]))
     fmt["zones"] = zones
     text = {key: override.get(key, cfg.get(key, "" if key == "eyebrow" else [])) for key in TEXT_KEYS}
+    text["wordmark"] = wordmark_text(cfg)
     return fmt, text
 
 
@@ -493,7 +506,8 @@ def render_type(fmt: dict, dst: str, size: tuple[int, int], text: dict) -> None:
     args = ["-size", "%dx%d" % (w, h), "xc:none",
             "-font", FONT_SUPPORT, "-pointsize", str(wordmark_px),
             "-kerning", str(round(wordmark_px * WORDMARK_TRACKING, 2)),
-            "-fill", RED, "-annotate", "+%d+%d" % (x, round(h * WORDMARK_BASELINE)), WORDMARK]
+            "-fill", RED, "-annotate", "+%d+%d" % (x, round(h * WORDMARK_BASELINE)),
+            text.get("wordmark") or WORDMARK]
     headline = text["headline"]
     if headline:
         headline_px = headline_size(fmt, size, headline)
@@ -553,9 +567,10 @@ def describe(name: str, strength: float, met: bool, before: list, after: list) -
     return "%-8s scrim %.2f   %s   %s" % (name, strength, zones, "ok" if met else "TARGET NOT MET")
 
 
-def wordmark_stats(fmt: dict, path: str, size: tuple[int, int], strength: float) -> tuple[float, float]:
+def wordmark_stats(fmt: dict, path: str, size: tuple[int, int], strength: float, wordmark: str = WORDMARK) -> tuple[float, float]:
     """(mean, p95) luminance behind the wordmark once the scrim is on."""
-    zone = (fmt["margin_x"], WORDMARK_BASELINE - 0.04, fmt["margin_x"] + 0.34, WORDMARK_BASELINE + 0.02)
+    width = 0.34 if wordmark == WORDMARK else min(0.98 - fmt["margin_x"], wordmark_span(wordmark, size) + 0.04)
+    zone = (fmt["margin_x"], WORDMARK_BASELINE - 0.04, fmt["margin_x"] + width, WORDMARK_BASELINE + 0.02)
     return zone_stats(fmt, zone_grid(path, size, zone), zone, strength)
 
 
@@ -610,7 +625,7 @@ def build(piece: str, format_names: list[str], measure_only: bool = False, force
             size = image_size(background)
             strength, met, before, after = solve_scrim(fmt, background, size)
             print(describe(name, strength, met, before, after), flush=True)
-            mean, p95 = wordmark_stats(fmt, background, size, strength)
+            mean, p95 = wordmark_stats(fmt, background, size, strength, text["wordmark"])
             print("%-8s behind the wordmark %5.1f/%3.0f   %s"
                   % ("", mean, p95, "ok" if p95 <= BAND_TARGET[1] else "TOO BRIGHT"), flush=True)
             layer = os.path.join(work, "type.png")

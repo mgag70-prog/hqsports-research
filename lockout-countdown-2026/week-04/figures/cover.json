@@ -1,0 +1,19 @@
+{
+  "builder": "cover-options",
+  "note": "Full-bleed cover composed by figures/cover-options/build_options.py (command: cover), not by tools/compose_cover.py, whose panel layout would not reproduce it. Background is option A as generated, unedited: a fal-ai/nano-banana-pro/edit of week 3's installed background. Numerals are Charter Bold lining figures. Its record is in cover-prompt.md. Rebuild: python3 lockout-countdown-2026/week-04/figures/cover-options/build_options.py cover",
+  "subject": "Edit this photograph. Keep the same scene, camera angle, framing, lighting, haze, colors, chalk lines and hourglass exactly as they are. Change only the sand. The top bulb is now empty clear glass except for a last small pinch of brick red sand sitting right at the neck, with a hair-thin thread of sand still falling through. No sand is left anywhere else in the top bulb. The pile in the bottom bulb is a little higher and wider than before. The white leather baseball with red stitching rests on the slope of the pile in the bottom bulb, fully visible, at the same size as before.",
+  "edit_of": "week-03/figures/raw/cover-background.png",
+  "seed": 7401,
+  "request": "01a212e5-e7f7-77c0-a48d-9b24d3c6b9e7",
+  "headline": [
+    "6 days.",
+    "$1 billion."
+  ],
+  "square_crop_x": 0.22,
+  "formats": {
+    "wide": {
+      "headline_max_width": 0.33,
+      "headline_max_size": 0.12
+    }
+  }
+}

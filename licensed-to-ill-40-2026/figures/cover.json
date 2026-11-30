@@ -1,0 +1,23 @@
+{
+  "builder": "cover-options",
+  "note": "Full-bleed cover composed by figures/cover-options/build_options.py (command: cover), not by tools/compose_cover.py, whose panel layout would not reproduce it. Background is option C as generated (fal-ai/nano-banana-pro, fresh generation), mirrored in composition. Numerals are Charter Bold lining figures. The wordmark carries the series name. Its record is in cover-prompt.md. Rebuild: python3 licensed-to-ill-40-2026/figures/cover-options/build_options.py cover",
+  "subject": "A framed gold record award hanging on a dim dark navy office wall, placed right of center in the frame, the gold disc with a plain blank center and a small blank brass plate under it inside the frame, and below it a wooden desk with an open ruled ledger whose pages are empty, a brass desk lamp with a brick red shade throwing one hard pool of light up the wall and across the ledger.",
+  "seed": 9603,
+  "request": "01a22515-334c-75a3-9c2d-55c4e802b500",
+  "headline": [
+    "79 days.",
+    "Then 28 years."
+  ],
+  "wordmark": "LEDGER & WHISTLE · OFF THE FIELD",
+  "square_crop_x": 0.04,
+  "flip": true,
+  "band_boost": true,
+  "formats": {
+    "wide": {
+      "headline_max_width": 0.21
+    },
+    "square": {
+      "headline_max_width": 0.66
+    }
+  }
+}

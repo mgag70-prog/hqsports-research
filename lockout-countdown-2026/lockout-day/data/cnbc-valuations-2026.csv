@@ -1,0 +1,32 @@
+rank,team,value_b,revenue_2025_m,ebitda_2025_m,debt_pct,owner
+1,Yankees,9.00,755,5,1,Steinbrenner family
+2,Dodgers,8.00,950,92,8,Guggenheim Baseball Management
+3,Cubs,5.25,552,74,8,Ricketts family
+4,Red Sox,5.00,537,66,5,John Henry and Thomas Werner
+5,Giants,3.80,491,38,4,Greg Johnson
+6,Phillies,3.60,523,-51,4,Middleton family and Buck family
+7,Mets,3.55,520,-280,8,Steve and Alexandra Cohen
+8,Astros,3.30,486,33,2,Jim Crane
+9,Braves,3.25,508,32,8,Atlanta Braves Holdings
+10,Padres,3.10,484,20,11,Seidler family
+11,Rangers,2.75,441,-13,25,Ray Davis
+12,Angels,2.70,401,-11,0,Arturo and Carole Moreno
+13,Cardinals,2.60,376,25,7,"William DeWitt, Jr."
+14,Blue Jays,2.55,447,-39,0,Rogers Communications
+15,Athletics,2.50,324,2,8,John Fisher
+16,Mariners,2.35,411,42,11,"John Stanton, Chris Larson"
+17,White Sox,2.15,224,-54,9,"Jerry Reinsdorf, Justin and Mat Ishbia"
+18,Nationals,2.05,314,-17,27,Lerner family
+19,Orioles,2.00,328,-21,11,David Rubenstein
+20,Diamondbacks,1.98,360,-11,6,Ken Kendrick
+21,Tigers,1.93,356,20,8,Ilitch family
+22,Brewers,1.90,350,32,13,Mark Attanasio
+23,Rockies,1.75,325,20,7,Charles and Richard Monfort
+24,Rays,1.70,287,27,7,Patrick Zalupski
+25,Guardians,1.69,339,37,6,"Paul Dolan, David Blitzer"
+26,Reds,1.68,351,45,9,Robert Castellini
+27,Twins,1.65,352,20,12,Pohlad family
+28,Pirates,1.64,334,30,9,Nutting family
+29,Royals,1.63,332,5,17,John Sherman
+30,Marlins,1.40,304,35,29,Bruce Sherman
+avg,Average,2.95,426,7,9,CNBC's stated averages (all 30)

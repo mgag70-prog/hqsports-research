@@ -12,7 +12,7 @@ Working subtitle (under 150 characters): What Ledger & Whistle is, when it publi
 
 ## 2. The week (image + short list)
 - Image: notes/the-ledger/header/week-card-1200x630.png (Matt inserts it in Substack).
-- Monday: The Ledger, a Note grading every call. Wednesday: the Midweek Series (right now, the countdown to baseball's lockout). Friday: one question, one dataset, one answer. Sunday: the week's numbers in one place.
+- Monday: The Ledger, a Note grading every call. Wednesday: the Midweek Series (right now, baseball's lockout; the countdown ran out on December 2). Friday: one question, one dataset, one answer. Sunday: the week's numbers in one place.
 
 ## 3. Five to read first (title as link + one line from the piece's own dek; no new numbers)
 1. The median buyer paid 24% more than Forbes said the team was worth. The trophy teams didn't get the biggest premiums. https://ledgerandwhistle.substack.com/p/the-median-buyer-paid-24-more-than
@@ -23,8 +23,8 @@ Working subtitle (under 150 characters): What Ledger & Whistle is, when it publi
    Line: after inflation the price rose 13.0% in the first 11 years and 44.9% in the last six. (This is the personal one; say so.)
 4. Pete Crow-Armstrong was paid $894,000 to win the MVP. https://ledgerandwhistle.substack.com/p/pete-crow-armstrong-was-paid-894000
    Line: the MVP bonus comes from a league pool both sides of the lockout are fighting over.
-5. 13 days left, and MLB took its salary-cap case to fans. https://ledgerandwhistle.substack.com/p/13-days-left-and-mlb-took-its-salary
-   Line: on 2026 payrolls the top club spent 5.13 times the bottom one. Mention it's part of the weekly lockout countdown.
+5. Baseball is locked out. Clubs committed $2.3 billion to free agents on the way in. https://ledgerandwhistle.substack.com/p/baseball-is-locked-out-clubs-committed
+   Line: across 77 deals, clubs committed 136.2% of what they did before the last lockout. Mention it closes the weekly lockout countdown. (Replaced "13 days left" on December 2.)
 
 ## 4. Close
 - One line inviting replies: tell me what sports-business question you want answered with numbers.

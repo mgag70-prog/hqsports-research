@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check start-here/draft.md: every number appears in the draft.md of the piece it sits beside, every link
 resolves to a URL listed in outline.md, house rules hold, and the paste page matches the draft.
+The lockout-day piece is linked as [URL] until it publishes; replace PLACEHOLDER's entry in PIECES with the real link then.
 Usage: python3 check.py   (exits 1 on any failure)"""
 import re
 import sys
@@ -14,11 +15,12 @@ PIECES = {  # Substack URL -> the piece whose draft.md must hold every number in
     "https://ledgerandwhistle.substack.com/p/taxpayers-have-committed-135-billion": "stadium-subsidies-2026",
     "https://ledgerandwhistle.substack.com/p/i-paid-for-the-same-four-wrigley": "wrigley-season-tickets-2026",
     "https://ledgerandwhistle.substack.com/p/pete-crow-armstrong-was-paid-894000": "pca-mvp-award-2026",
-    "https://ledgerandwhistle.substack.com/p/13-days-left-and-mlb-took-its-salary": "lockout-countdown-2026/week-03",
+    "https://ledgerandwhistle.substack.com/p/baseball-is-locked-out-clubs-committed": "lockout-countdown-2026/lockout-day",
 }
+PLACEHOLDER = "[URL]"
 NUM = re.compile(r"\$?\d[\d,]*(?:\.\d+)?%?")
 WORDS = r"\b(two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\b"
-LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+|\[URL\])\)")
 fails = []
 
 
@@ -35,7 +37,7 @@ def numbers(text):
 
 
 raw = DRAFT.read_text()
-outline_urls = set(re.findall(r"https?://[^\s)]+", OUTLINE.read_text()))
+outline_urls = set(re.findall(r"https?://[^\s)]+", OUTLINE.read_text())) | ({PLACEHOLDER} if PLACEHOLDER in OUTLINE.read_text() else set())
 title, subtitle = raw.splitlines()[0], raw.splitlines()[2]
 body = raw.split("\n---\n", 1)[1]
 
@@ -84,7 +86,8 @@ check("reply invitation", "Reply and tell me." in raw, True)
 # -- paste page --
 if PASTE.exists():
     page = PASTE.read_text()
-    check("paste: live links match the draft", re.findall(r'<a href="([^"]+)">', page), [u for _, u in links])
+    check("paste: live links match the draft", re.findall(r'<a href="([^"]+)">', page), [u for _, u in links if u != PLACEHOLDER])
+    check("paste: the unpublished piece is marked, not linked", page.count("[LINK TO ADD"), sum(u == PLACEHOLDER for _, u in links))
     check("paste: no raw markdown links", "](" in page, False)
     check("paste: week card slot", "[Insert image: week card" in page, True)
     check("paste: subscribe slot", "[Insert subscribe button]" in page, True)

@@ -1,0 +1,18 @@
+{
+  "builder": "cover-options",
+  "note": "Full-bleed cover composed by figures/cover-options/build_options.py (command: cover), not by tools/compose_cover.py, whose panel layout would not reproduce it. Background is option B2 as generated, unedited (fal-ai/nano-banana-pro, December 2, 2026). It replaced week 1's option A, the chained door, which was installed earlier the same day. Numerals are Charter Bold lining figures. Its record is in cover-prompt.md. Rebuild: python3 lockout-countdown-2026/lockout-day/figures/cover-options/build_options.py cover",
+  "subject": "The main entrance gate of a big old city ballpark at dawn, seen from the plaza outside: a tall heavy wrought-iron gate with vertical bars set between two red-brick pillars, closed, with a heavy steel chain and a large brass padlock across the middle of the gate in the upper middle of the frame. Through the bars, a dark empty concourse and beyond it a thin sliver of floodlit green outfield grass. One white leather baseball with red stitching rests alone on the plaza pavement in front of the gate at the lower right of the frame. The left third of the frame is plain dark brick wall in deep shadow. There is no chain-link fence and no wire mesh anywhere, there are no ticket windows, and the brick, the gate and the walls are completely blank.",
+  "option": "B2",
+  "seed": 7505,
+  "request": "01a23720-ee16-7082-bef7-238fdd89c28c",
+  "headline": [
+    "Locked out.",
+    "$2.3 billion in."
+  ],
+  "square_crop_x": 0.84,
+  "formats": {
+    "square": {
+      "headline_max_width": 0.62
+    }
+  }
+}

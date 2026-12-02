@@ -11,7 +11,7 @@ Ledger & Whistle covers the business of sports, by the numbers. Every piece star
 ## The week
 
 - **Monday:** The Ledger, a Note grading every call.
-- **Wednesday:** the Midweek Series. Right now that's the countdown to baseball's lockout.
+- **Wednesday:** the Midweek Series. Right now that's baseball's lockout, now that the countdown has run out.
 - **Friday:** one question, one dataset, one answer.
 - **Sunday:** the week's numbers in one place.
 
@@ -21,7 +21,7 @@ Ledger & Whistle covers the business of sports, by the numbers. Every piece star
 2. [Taxpayers have committed $13.5 billion to 19 stadiums and arenas that haven't opened yet.](https://ledgerandwhistle.substack.com/p/taxpayers-have-committed-135-billion) Across 38 deals the public put in $18.3 billion, and the ones still being built ask for more of the bill, not less.
 3. [I paid for the same four Wrigley seats for 18 years.](https://ledgerandwhistle.substack.com/p/i-paid-for-the-same-four-wrigley) This is the personal one, built from my own invoices. After inflation the price rose 13.0% in the first 11 years and 44.9% in the last six.
 4. [Pete Crow-Armstrong was paid $894,000 to win the MVP.](https://ledgerandwhistle.substack.com/p/pete-crow-armstrong-was-paid-894000) The bonus comes out of a league pool that both sides of the lockout fight are arguing over.
-5. [13 days left, and MLB took its salary-cap case to fans.](https://ledgerandwhistle.substack.com/p/13-days-left-and-mlb-took-its-salary) It's part of the weekly countdown to the lockout. On 2026 payrolls, the top club spent 5.13 times the bottom one.
+5. [Baseball is locked out. Clubs committed $2.3 billion to free agents on the way in.](https://ledgerandwhistle.substack.com/p/baseball-is-locked-out-clubs-committed) It closes the weekly countdown to the lockout. Across 77 deals, clubs committed 136.2% of what they did before the last one.
 
 What sports-business question do you want answered with numbers? Reply and tell me.
 

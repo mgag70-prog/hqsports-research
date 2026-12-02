@@ -15,6 +15,8 @@ assert (HERE.parent / WEEK_CARD).exists(), WEEK_CARD
 
 def inline(text):
     out = html.escape(text, quote=False)
+    # a piece with no URL yet: keep its title as text and mark the spot, so a dead link can't be pasted
+    out = re.sub(r"\[([^\]]+)\]\(\[URL\]\)", r"\1 <strong>[LINK TO ADD: this piece's URL, once it publishes]</strong>", out)
     out = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", lambda m: f'<a href="{m[2]}">{m[1]}</a>', out)
     out = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", out)
     return re.sub(r"(?<![\w*])\*(.+?)\*(?![\w*])", r"<em>\1</em>", out)

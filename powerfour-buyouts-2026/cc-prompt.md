@@ -1,0 +1,9 @@
+Use /anti-ai-slop-writing. Draft the Friday piece in ~/code/hqsports-research/powerfour-buyouts-2026.
+
+Read first: outline.md, data/buyouts.csv, data/context.csv, model/recompute.py, and the Penn State piece's draft (../penn-state-buyout-2026/draft.md) for house layout and the precedent. Dollar style: $X.X million / $X.XX billion (no "$1,234 million").
+
+1. Write draft.md from the outline, 1,000 to 1,300 words. Every number from the data files or recompute.py; the Norvell scenario must be labeled as my arithmetic. No ordinals in dates, no em dashes. Call 19 carries the [MATT TO CONFIRM] tag.
+2. Build figures/build_figures.py with fig-01 and fig-02 per the outline (house style from ../lockout-countdown-2026/lockout-day/figures/build_figures.py, 1200 px plus 700 px), and figures/captions.md.
+3. x-thread.md (4 to 5 posts, [URL] placeholder after the cover line in the last post), build_paste.py (copy from the lockout-day folder) and paste-into-substack.html; add powerfour-buyouts-2026/paste-into-substack.html, powerfour-buyouts-2026/raw/ and powerfour-buyouts-2026/figures/cover-options/contact-sheet.png to .gitignore.
+4. Cover: cover-options builder, three options, fal nano-banana-pro. Cover line: "$122.7 million. One school pays it all." House rules: no people, logos, team marks, readable text or numerals; lining figures; X-card safe zone; 1080x1080 square too. A: an empty college football head coach's office at night, desk cleared, a framed photo turned face down, a single game ball on the shelf. B: a stadium tunnel with a lone headset left on a bench under the lights. C: a stack of signed contract pages on a mahogany desk beside a whistle, a fountain pen on top. Rank them.
+5. Add draft checks to model/recompute.py and run python3 model/recompute.py until ALL CHECKS PASS. Report title, dek, word count, recompute result and cover paths.

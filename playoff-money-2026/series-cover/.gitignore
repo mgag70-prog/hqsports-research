@@ -1,0 +1,5 @@
+# option A and B backgrounds are committed, so a week's cover can be rebuilt on any machine
+raw/*
+!raw/option-A-background.png
+!raw/option-B-background.png
+contact-sheet.png

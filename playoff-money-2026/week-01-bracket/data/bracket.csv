@@ -1,0 +1,13 @@
+seed,team,conference,bye,first_round_opponent_seed,first_round_site
+1,Georgia,SEC,yes,,
+2,Utah,Big 12,yes,,
+3,Notre Dame,Independent,yes,,
+4,Wake Forest,ACC,yes,,
+5,Texas,SEC,no,12,"Austin, Texas"
+6,Tennessee,SEC,no,11,"Knoxville, Tennessee"
+7,Miami,ACC,no,10,"Miami Gardens, Florida"
+8,BYU,Big 12,no,9,"Provo, Utah"
+9,Indiana,Big Ten,no,8,"Provo, Utah"
+10,Texas Tech,Big 12,no,7,"Miami Gardens, Florida"
+11,Iowa,Big Ten,no,6,"Knoxville, Tennessee"
+12,Boise State,Pac-12,no,5,"Austin, Texas"

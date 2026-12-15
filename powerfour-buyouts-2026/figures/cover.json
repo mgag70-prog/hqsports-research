@@ -1,0 +1,18 @@
+{
+  "builder": "cover-options",
+  "note": "Full-bleed cover composed by figures/cover-options/build_options.py (command: cover), not by tools/compose_cover.py, whose panel layout would not reproduce it. Background is option A as generated, unedited (fal-ai/nano-banana-pro, December 4, 2026). Installed as the top-ranked of three options, pending Matt's choice. Numerals are Charter Bold lining figures. Its record is in cover-prompt.md. Rebuild: python3 powerfour-buyouts-2026/figures/cover-options/build_options.py cover",
+  "subject": "An empty college football head coach's office at night, a big dark wooden desk cleared of everything except one picture frame lying face down on it, a single brown leather football resting alone on a shelf on the wall behind the desk in the upper right of the frame, a brick red leather chair pushed back from the desk, tall windows looking out on a dark empty stadium, and one hard light from the side raking across the bare desk. The shelves and walls are otherwise bare and completely blank.",
+  "option": "A",
+  "seed": 7601,
+  "request": "01a24138-18fc-7ff2-917c-1c5d1b8dd72d",
+  "headline": [
+    "$122.7 million.",
+    "One bill is certain."
+  ],
+  "square_crop_x": 0.41,
+  "formats": {
+    "wide": {
+      "headline_max_width": 0.64
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "builder": "cover-options",
+  "note": "Full-bleed cover composed by figures/cover-options/build_options.py (command: cover), not by tools/compose_cover.py, whose panel layout would not reproduce it. Background is option B as generated, unedited (fal-ai/nano-banana-pro, December 11, 2026). Installed as the top-ranked of three options, pending Matt's choice. Numerals are Charter Bold lining figures. Its record is in cover-prompt.md. Rebuild: python3 cfb-grading-2026/figures/cover-options/build_options.py cover",
+  "subject": "A yellow weighted penalty flag lying crumpled on frost-covered grass beside a single brown leather football, in the right half of the frame, on an empty football field at dawn, seen from ground level, the frost glittering in low hard sunlight, empty dark grandstands far off in the haze, and one brick red pylon at the edge of the field. The field has no painted markings near the camera.",
+  "option": "B",
+  "seed": 7802,
+  "request": "01a26554-a582-7432-b851-de18037f496f",
+  "headline": [
+    "Two byes.",
+    "Bottom-20 budgets."
+  ],
+  "square_crop_x": 0.3,
+  "formats": {
+    "wide": {
+      "headline_max_width": 0.5
+    }
+  }
+}

@@ -70,3 +70,15 @@ cubs-commitments-2026/figures/cover-options/contact-sheet.png
 licensed-to-ill-40-2026/paste-into-substack.html
 licensed-to-ill-40-2026/raw/
 licensed-to-ill-40-2026/figures/cover-options/contact-sheet.png
+# Power 4 buyouts piece: paste page, fetched pages and the contact sheet stay local
+powerfour-buyouts-2026/paste-into-substack.html
+powerfour-buyouts-2026/raw/
+powerfour-buyouts-2026/figures/cover-options/contact-sheet.png
+# CFB Playoff Money series: paste pages and fetched pages stay local
+playoff-money-2026/*/paste-into-substack.html
+playoff-money-2026/*/raw/
+# ...except the series cover's raw/, whose own .gitignore keeps the option A and B backgrounds
+!playoff-money-2026/series-cover/raw/
+# CFB grading piece: fetched pages and the contact sheet stay local; the paste page is covered by the one-level rule above
+cfb-grading-2026/raw/
+cfb-grading-2026/figures/cover-options/contact-sheet.png

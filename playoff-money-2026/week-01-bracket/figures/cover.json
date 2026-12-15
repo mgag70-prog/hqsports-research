@@ -1,0 +1,15 @@
+{
+  "builder": "series-cover",
+  "series": "CFB Playoff Money",
+  "wordmark": "LEDGER & WHISTLE · CFB PLAYOFF MONEY",
+  "headline": [
+    "$116 million.",
+    "Not all of it stays."
+  ],
+  "option": "A",
+  "background": "playoff-money-2026/series-cover/raw/option-A-background.png",
+  "model": "fal-ai/nano-banana-pro",
+  "seed": 7701,
+  "request": "01a25b70-053d-7c30-998c-31d17c104b41",
+  "rebuild": "python3 playoff-money-2026/series-cover/build_series.py cover playoff-money-2026/week-01-bracket \"$116 million. | Not all of it stays.\" --option A"
+}

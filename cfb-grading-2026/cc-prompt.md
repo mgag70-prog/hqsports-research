@@ -1,0 +1,9 @@
+Use /anti-ai-slop-writing. Draft today's Friday piece in ~/code/hqsports-research/cfb-grading-2026.
+
+Read first: outline.md, every file in data/, model/recompute.py, and the two pieces being graded (../cfb-roster-budgets-2026/draft.md and ../big-ten-spending-2026/draft.md). House layout from ../powerfour-buyouts-2026; dollar style $X.X million.
+
+1. Write draft.md, 900 to 1,200 words. Quote each call verbatim from data/context.csv. Every number from the data or recompute.py; say that budgets are September estimates from Piece 1. Grade each sub-call Right or Wrong as the outline sets out; for the big-spenders half, write "Wrong" and show three of seven. No ordinals, no em dashes. Call 21 carries the [MATT TO CONFIRM] tag. Disclosure in About this piece: "I'm an Illinois basketball and football fan, not an alum." (Illinois is graded here.)
+2. Build figures/build_figures.py with fig-01 and fig-02 per the outline (house style, 1200 px plus 700 px) and captions.md.
+3. Cover: cover-options builder, three options, fal nano-banana-pro, cover line "Two byes. Bottom-20 budgets." House rules: no people, logos, team marks, readable text or numerals; footballs brown leather with white laces; lining figures; X-card safe zone; 1080x1080 square. A: a red grading pen resting on a printed scorecard grid on a press-box desk, a blurred lit field beyond (grid with no readable text). B: a referee's flag and a football on a frost-covered empty field at dawn. C: a stack of old newspaper sports sections (no readable text) with a football on top under a desk lamp. Rank them.
+4. x-thread.md (4 to 5 posts, [URL] after the cover line), build_paste.py and paste-into-substack.html (gitignored via the existing rule).
+5. Add draft checks to model/recompute.py; run it until ALL CHECKS PASS. Report title, dek, word count, recompute result, cover paths and any grade wording for me to confirm.

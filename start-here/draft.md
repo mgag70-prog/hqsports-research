@@ -11,7 +11,7 @@ Ledger & Whistle covers the business of sports, by the numbers. Every piece star
 ## The week
 
 - **Monday:** The Ledger, a Note grading every call.
-- **Wednesday:** the Midweek Series. Right now that's baseball's lockout, now that the countdown has run out.
+- **Wednesday:** the Midweek Series. Right now that's CFB Playoff Money, through the title game on January 25.
 - **Friday:** one question, one dataset, one answer.
 - **Sunday:** the week's numbers in one place.
 

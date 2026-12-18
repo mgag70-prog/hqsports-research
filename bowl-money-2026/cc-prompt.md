@@ -1,0 +1,9 @@
+Use /anti-ai-slop-writing. Draft the Friday piece in ~/code/hqsports-research/bowl-money-2026. It publishes Friday morning, December 18.
+
+Read first: outline.md, data/context.csv, model/recompute.py; house layout and dollar style from ../playoff-money-2026/week-02-home-game/draft.md (no series label on this one).
+
+1. Write draft.md from the outline, 900 to 1,200 words. Every number from context.csv or recompute.py. No ordinals, no em dashes. No Call in this piece and no attendance figures. Link CFB Playoff Money week 1 (https://ledgerandwhistle.substack.com/p/the-playoff-bracket-pays-116-million) once.
+2. Build figures/build_figures.py with fig-01 and fig-02 (house style, 1200 px plus 700 px) and figures/captions.md.
+3. Cover: cover-options builder as in ../powerfour-buyouts-2026/figures/cover-options/, three options, fal nano-banana-pro, 1200x630 plus 1080x1080. Cover line: "$8.2 million bowl. | $1.9 million at stake." House rules: no people, logos, team marks, readable text or numerals; footballs brown leather with white laces; lining figures; X-card safe zone. A: an empty Florida bowl stadium at dusk, palm trees past the upper deck, most seats empty. B: a brown leather football resting on a stack of wooden citrus crates in an empty locker room. C: a long row of empty stadium seats in the rain under lights, one folded program-sized blank card on a seat. Rank them; I pick.
+4. x-thread.md (4 to 5 posts, [URL] after the cover line), build_paste.py (copy from the week-02 folder) and paste-into-substack.html; add bowl-money-2026/paste-into-substack.html, bowl-money-2026/raw/ and bowl-money-2026/figures/cover-options/contact-sheet.png to .gitignore.
+5. Add draft checks to model/recompute.py (title, dek, key phrases, no em dashes, no ordinals, every link in the data files, thread posts ≤280 with links as 23) and run it until ALL CHECKS PASS. Report title, dek, word count, recompute result, cover options ranked.

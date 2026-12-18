@@ -1,0 +1,13 @@
+{
+  "builder": "cover-options",
+  "note": "Full-bleed cover composed by figures/cover-options/build_options.py (command: cover), not by tools/compose_cover.py, whose panel layout would not reproduce it. Background is option A as generated, unedited (fal-ai/nano-banana-pro, December 18, 2026). Picked by Matt from three options. Numerals are Charter Bold lining figures. Its record is in cover-prompt.md. Rebuild: python3 bowl-money-2026/figures/cover-options/build_options.py cover",
+  "subject": "An empty bowl stadium in a warm subtropical city at dusk seen from high in the stands, rows and rows of empty seats, tall palm trees rising past the rim of the upper deck against a deep blue evening sky, the floodlights just coming on, and one section of brick red seats among the dark navy ones. The stadium is plain and unmarked, the field is bare grass with no markings, and every board and wall is blank.",
+  "option": "A",
+  "seed": 8201,
+  "request": "01a28994-d842-7940-a7d4-04efc3a8a8a3",
+  "headline": [
+    "$8.2 million bowl.",
+    "$1.9 million at stake."
+  ],
+  "square_crop_x": 0.22
+}

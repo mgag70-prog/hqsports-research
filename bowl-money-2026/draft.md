@@ -1,0 +1,105 @@
+# Alabama turned down an $8.2 million bowl. It gave up about $1.9 million.
+
+*In the SEC, most of a bowl check goes to the conference. That's also why bowl teams look like they lose money.*
+
+---
+
+Alabama plays Cincinnati in the Gasparilla Bowl in Tampa today, Friday, December 18, when it could have waited for the Citrus Bowl in Orlando on January 2. As the SEC's top-ranked team outside the playoff, Alabama "had first choice and chose Gasparilla," a conference spokesperson told AL.com. The school's NIL entity said the earlier date was the main goal, because it leaves more time before the transfer portal opens, and athletic director Greg Byrne called reports that Alabama had threatened to opt out of a bowl "100% inaccurate."
+
+The Citrus paid $8.2 million and the Gasparilla $1.125 million, according to Business of College Sports figures that AL.com cited on December 10. That's a gap of about $7.1 million. Those are numbers from the games after the 2022 season, though, and the Gasparilla Bowl told AL.com it doesn't disclose payouts, so both may have moved since.
+
+Alabama didn't give up $7.1 million. Most of that money was never going to be Alabama's.
+
+## The check doesn't go to Alabama
+
+The SEC's bylaws, as AL.com reported them, split a bowl payout by size. When a bowl pays more than $6 million, the school that played keeps $3 million plus a travel allowance; when it pays less than $2 million, the school keeps $1.1 million plus travel. The rest goes to the commissioner and is divided into equal shares, one for the conference and one for each member.
+
+Run Alabama through both games. At the Citrus it would have kept $3 million, 36.6% of the check, and sent $5.2 million to the pool. At the Gasparilla it keeps $1.1 million of $1.125 million, or 97.8%, which leaves the pool about $25,000.
+
+So the choice cost Alabama about $1.9 million, 26.9% of the gap between the two payouts. AL.com's Matt Stahl got to the same $1.9 million first. I've left the travel allowances out because I couldn't find a published figure for either game.
+
+![fig-01: what Alabama keeps and what goes to the SEC pool at the Citrus Bowl and the Gasparilla Bowl](figures/fig-01-alabama-bowl-check.png)
+
+*[Caption: figures/captions.md, fig-01-alabama-bowl-check]*
+
+The Citrus check still reaches the SEC. Oklahoma took the slot Alabama passed on and plays Wisconsin in Orlando on January 2, so the rest of the league didn't lose that money.
+
+The school's cut has grown, too. Under the 2023-24 bylaws a team in a bowl paying $6 million or more kept $2.05 million, and the remainder was split into 15 shares. It's $3 million now, $0.95 million more.
+
+Tickets are the cost nobody can see yet. For a bowl paying less than $6 million, the 2023-24 bylaws make the school "fully responsible for the contractually guaranteed ticket purchase number," and AL.com quotes the same rule as current. At $6 million and up, unused tickets come off the top before the conference splits anything. The cheaper bowl put that risk on Alabama alone, and I couldn't find how many tickets it guaranteed in Tampa.
+
+## The Big Ten does it the same way
+
+The Big Ten pools its bowl payouts and its playoff money. Each bowl team takes a set share for its expenses, the league office takes an assessment and its bowl staffing costs, and what's left "shall be divided equally among all universities," according to the conference handbook as the Wisconsin State Journal quoted it in 2023.
+
+Wisconsin kept $2.225 million that season from a ReliaQuest Bowl that typically pays $6.4 million. That's 34.8%. Its 2023-24 budget projected $6.795 million in bowl money from the conference, $4.57 million more than it kept from its own game.
+
+A bowl outside the league's contracts works differently: the team keeps the whole payout and pays every bill. The Big Ten wrote that rule in 2022, after Rutgers filled in at the Gator Bowl following the 2021 season.
+
+Playoff money is pooled along the same lines, which was the subject of [week 1 of CFB Playoff Money](https://ledgerandwhistle.substack.com/p/the-playoff-bracket-pays-116-million).
+
+## "Every bowl team loses money"
+
+Action Network went through NCAA financial reports and subtracted bowl expenses and bowl coaching bonuses from bowl revenue. Its page lists five schools: LSU lost $1.28 million, Wyoming $1.23 million, Tennessee $1.21 million, Ole Miss $0.45 million and Memphis $0.33 million. "Every school analyzed posted a net loss," the page says, while the version Yahoo ran on December 7 covers 57 programs and says more than eight in 10 traditional bowl teams spent more than they brought in. Neither names the seasons or the bowls.
+
+What does that formula count as revenue? It uses the NCAA's Category 19, which is "all amounts received related to participation in a post-season bowl game," expense reimbursements and ticket sales included. A conference's split of bowl money is reported somewhere else: Category 13A, "conference distributions of revenue generated by a post-season bowl to conference members." Every member gets that check whether it played in a bowl or stayed home, and the formula leaves it out.
+
+A "bowl loss" by this math is mostly what the school was handed for the trip set against what the trip cost, plus the coaches' bonuses. Ole Miss took in $2.16 million and spent $2.07 million, so the trip itself was covered with $0.09 million to spare; the $0.54 million in bonuses made the loss. Memphis's loss is also smaller than its bonuses, which came to $0.44 million.
+
+![fig-02: bowl revenue, bowl expenses and coaching bonuses for the five schools on Action Network's page](figures/fig-02-bowl-loss-parts.png)
+
+*[Caption: figures/captions.md, fig-02-bowl-loss-parts]*
+
+I can't say what's inside any one school's Category 19. Schools don't all book the money they keep the same way, and the public reports don't show the split.
+
+The losses are real. Schools do spend more than they're handed, and a ticket guarantee can hurt badly: UConn was allotted 17,500 tickets for the 2011 Fiesta Bowl and sold 2,771. Its expenses reached $4.3 million against a $2.5 million stipend, and the AP wrote that it reportedly lost $1.8 million.
+
+But a number built from Category 19 leaves out the bowl money every member receives.
+
+## Back to Alabama
+
+The earlier date cost Alabama about $1.9 million, if the payouts are still near their 2022 levels, and the ticket guarantee is its own problem now. The other SEC schools get their Citrus shares from Oklahoma's game. Whatever Alabama's NCAA report shows for this trip, its share of the league's bowl pool belongs in a different category.
+
+## About this piece
+
+*Construction note. The $1.9 million is the SEC's $3 million for a bowl paying more than $6 million minus its $1.1 million for a bowl paying less than $2 million, both as AL.com reported the current bylaws; I haven't seen the current text myself. The payouts are 2022-season figures from Business of College Sports by way of AL.com. The 2023-24 rules come from the SEC's bylaws for that year, and the category definitions from the NCAA's 2019 reporting guide. The Big Ten numbers are from 2023.*
+
+*The data and the script that checks every number here are [public on GitHub](https://github.com/mgag70-prog/hqsports-research/tree/main/bowl-money-2026) for anyone who wants to rerun them.*
+
+## Sources
+
+- AL.com (Matt Stahl) via Yahoo, [How much money is Alabama losing by playing in Gasparilla Bowl instead of Citrus?](https://sports.yahoo.com/college-football/articles/much-money-alabama-losing-playing-111219468.html), December 10, 2026
+- AL.com (Matt Stahl) via Yahoo, [Why is Alabama in the Gasparilla Bowl instead of Citrus?](https://sports.yahoo.com/college-football/articles/why-alabama-gasparilla-bowl-instead-111218707.html), December 7, 2026
+- Southeastern Conference, [Constitution and Bylaws, 2023-24](https://a.espncdn.com/sec/media/2023/2023-24%20SEC%20Bylaws.pdf), Bylaw 31.21.1
+- Wisconsin State Journal (Todd D. Milewski) via Big Ten Central, [How the Big Ten distributes bowl payouts to Wisconsin, other schools](https://big10central.com/school/wisconsin/big-ten-bowl-game-payout-wisconsin/article_e62d3430-df7f-55eb-b399-025efa3c6b08.html), December 7, 2023, updated December 31, 2023
+- NCAA, [Financial Reporting System reporting categories](https://ncaaorg.s3.amazonaws.com/ncaa/finance/2019NCAAFIN_FRSReportingCategories.pdf), revised April 10, 2019
+- Action Network, [on what college bowl trips cost](https://www.actionnetwork.com/cfl/college-bowl-costs), undated
+- Action Network (Gautham Marthandan) via Yahoo, [College Football Bowl Games: Which Schools Lose the Most Money?](https://sports.yahoo.com/college-football/articles/college-football-bowl-games-schools-143731634.html), December 7, 2026
+- AP (Eric Olson) via WXYZ, [Conferences give bowl teams financial protection](https://www.wxyz.com/sports/college-sports/conferences-protect-bowl-teams-from-taking-big-financial-hit), December 4, 2015
+- Wikipedia, [2026-27 NCAA football bowl games](https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games) and [Gasparilla Bowl](https://en.wikipedia.org/wiki/Gasparilla_Bowl), retrieved December 18, 2026, for the matchups and dates
+- Ledger & Whistle, [The playoff bracket pays $116 million. Notre Dame keeps all of its share. Utah keeps a sixteenth.](https://ledgerandwhistle.substack.com/p/the-playoff-bracket-pays-116-million), December 9, 2026
+
+---
+
+## Not for publication
+
+READ FIRST
+
+- **Not "tonight".** The outline's section 1 is headed "Tonight in Tampa", but AL.com gives kickoff as 1:30 p.m. CT. The draft says "today".
+- **Action Network's page lists five schools.** Its "every school analyzed" means those five. The Yahoo version is the one that covers 57 programs and says "more than eight in 10". The draft says which is which.
+- **Action Network describes Category 19 differently from the NCAA.** Its page says Category 19 includes "conference distributions and bowl payouts". The NCAA guide puts conference distributions of bowl revenue in 13A and only expense reimbursements in 19. The draft uses the NCAA's wording and doesn't mention Action Network's description. Worth a sentence if you want it.
+- **Week 2 isn't linked.** The outline says link weeks 1 and 2; the prompt says week 1 once. I followed the prompt.
+- **"$0.09 million to spare" and "$0.95 million more"** are from recompute.py, not the outline.
+- **Not claimed:** how any school booked its retained share, any SEC travel allowance, Alabama's ticket guarantee, a 2026 payout for either bowl, a budget figure for Alabama.
+- **"I haven't seen the current text myself."** The current SEC bylaws aren't in the data; the $3 million and $1.1 million rest on AL.com.
+- No Call, no attendance figures, no disclosure line.
+
+Alternate titles:
+- Alabama picked the $1.125 million bowl. The choice cost it about $1.9 million, not $7.1 million.
+- Why every bowl team seems to lose money
+
+Cover line (verbatim): $8.2 million bowl. $1.9 million at stake.
+
+Cover: option A, the empty stadium at dusk, picked by Matt and installed as `figures/cover-fal-1200x630.png` and `figures/cover-fal-1080x1080.png`. B and C stay in `figures/cover-options/`.
+
+Open items: [URL] in x-thread.md until the piece publishes.

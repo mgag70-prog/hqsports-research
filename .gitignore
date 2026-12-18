@@ -82,3 +82,7 @@ playoff-money-2026/*/raw/
 # CFB grading piece: fetched pages and the contact sheet stay local; the paste page is covered by the one-level rule above
 cfb-grading-2026/raw/
 cfb-grading-2026/figures/cover-options/contact-sheet.png
+# bowl money piece (Dec 18): paste page, fetched pages and the contact sheet stay local
+bowl-money-2026/paste-into-substack.html
+bowl-money-2026/raw/
+bowl-money-2026/figures/cover-options/contact-sheet.png
